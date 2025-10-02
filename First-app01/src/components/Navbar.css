@@ -1,0 +1,16 @@
+body{
+    background-color: #212121;
+    color:black;
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+}
+li{
+list-style: none;
+}
+nav{
+    background-color: yellow;
+    padding: 15px;
+}
